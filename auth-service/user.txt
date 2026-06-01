@@ -1,0 +1,28 @@
+{
+  "user_name": "Cuong",
+  "age": 2,
+  "email": "lcslck321@gmail.com",
+  "password": "dangchandoi23"
+}
+{
+  "user_name": "Phan Cường",
+  "age": 20,
+  "email": "cuong040205a7@gmail.com",
+  "password": "dangchandoi23"
+}
+{
+  "user_name": "Mạnh Bùi",
+  "age": 20,
+  "email": "manhbui25@gmail.com",
+  "password": "dangchandoi23"
+}{
+  "user_name": "Đức Mạnh",
+  "age": 22,
+  "email": "namDinhBeo25@gmail.com",
+  "password": "dangndoi23"
+}{
+  "user_name": "Ban Duy",
+  "age": 2,
+  "email": "duybantho25@gmail.com",
+  "password": "dangndoi23"
+}
